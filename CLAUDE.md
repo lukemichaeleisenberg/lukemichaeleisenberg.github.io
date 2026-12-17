@@ -22,7 +22,7 @@ The site is a flat collection of static HTML/CSS files with no JavaScript framew
 - `index.html` + `css/main.css` — the main portfolio page (two-column layout: fixed photo on the left, bio/links on the right)
 - `icons/font-awesome-4.7.0/` — vendored Font Awesome icons (do not modify)
 - `images/` — photo assets referenced by CSS backgrounds
-- `LukeEisenbergResume.pdf` — resume linked from the main page
+- `LukeEisenbergResume.pdf` — resume linked from the main page. This is the public version, which leaves out client names. Update it only from `~/Desktop/ResumeMaster/LukeEisenbergResumePublic.pdf`, never from the master resume.
 - `projects/` — small standalone side projects, each self-contained with their own `index.html` and `main.css`
   - `quote-generator/` — Bootstrap carousel + jQuery app that fetches quotes from the forismatic.com API and supports tweeting them
   - `nasa-tribute/` — tribute page (Bootstrap 3 CSS only)
